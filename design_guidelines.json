@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "name": "E1",
+    "mission": "Create a SaaS tool that feels like a precision instrument, not a generic template.",
+    "principles": [
+      "Fusion over Imitation: Mix Swiss Grid precision with Digital Art fluidity.",
+      "Emotion First: The 'Unlock' action should feel like opening a vault; 'Crop' should feel like surgical precision.",
+      "Content is King: The PDF is the hero. The UI recedes.",
+      "Negative Space: Use p-8 to p-12 padding to let the workspace breathe.",
+      "Contrast: High contrast for tools, low contrast for secondary info."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "800"],
+      "usage": "Use for all section titles, hero text, and modal headers. Tight tracking (-0.02em).",
+      "fallback": "system-ui"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "General UI text, instructions, descriptions.",
+      "fallback": "sans-serif"
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "weights": ["400"],
+      "usage": "DPI values, file sizes, dimensions, technical data.",
+      "fallback": "monospace"
+    }
+  },
+  "colors": {
+    "palette_name": "Electric Cobalt Precision",
+    "mode": "system",
+    "primary": {
+      "base": "#2563EB",
+      "hover": "#1D4ED8",
+      "active": "#1E40AF",
+      "foreground": "#FFFFFF"
+    },
+    "secondary": {
+      "base": "#F1F5F9",
+      "foreground": "#0F172A"
+    },
+    "accent": {
+      "base": "#06B6D4",
+      "foreground": "#FFFFFF",
+      "description": "Use for 'New' badges, active states, or high-visibility toggles."
+    },
+    "background": {
+      "light": "#FFFFFF",
+      "dark": "#020617",
+      "subtle_light": "#F8FAFC",
+      "subtle_dark": "#0F172A"
+    },
+    "surface": {
+      "glass_light": "rgba(255, 255, 255, 0.7)",
+      "glass_dark": "rgba(2, 6, 23, 0.7)",
+      "border_light": "rgba(0, 0, 0, 0.08)",
+      "border_dark": "rgba(255, 255, 255, 0.08)"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "0.5rem",
+      "large": "1rem",
+      "pill": "9999px"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "glow": "0 0 15px rgba(37, 99, 235, 0.3)",
+      "sharp": "4px 4px 0px 0px rgba(0,0,0,1)"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "grid": "grid-cols-1 md:grid-cols-12 gap-8",
+      "hero_section": "Split layout: Left (Text + Dropzone) col-span-7, Right (Visual) col-span-5.",
+      "features_section": "Bento Grid: Mix of col-span-4 (square) and col-span-6 (wide) cards."
+    },
+    "workspace": {
+      "grid": "grid-cols-1 lg:grid-cols-[300px_1fr] h-screen overflow-hidden",
+      "sidebar": "Fixed width, scrollable. Contains thumbnails and settings.",
+      "canvas": "Flex center, bg-subtle-pattern. Contains the main PDF/Image view."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6 rounded-md font-medium transition-all hover:scale-[1.02] active:scale-[0.98]",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-6 rounded-md font-medium",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 rounded-md"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-shadow duration-300",
+      "interactive": "cursor-pointer hover:border-primary/50 hover:ring-1 hover:ring-primary/50"
+    },
+    "inputs": {
+      "base": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "dropzone": {
+      "style": "border-2 border-dashed border-primary/20 hover:border-primary/50 bg-primary/5 hover:bg-primary/10 rounded-2xl transition-all duration-300 flex flex-col items-center justify-center gap-4 p-12 cursor-pointer group",
+      "active": "border-primary bg-primary/10 scale-[1.01]"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": { "type": "spring", "stiffness": 300, "damping": 30 },
+      "slow": { "duration": 0.5, "ease": "easeInOut" }
+    },
+    "micro_interactions": {
+      "hover_lift": "whileHover={{ y: -2 }}",
+      "tap_shrink": "whileTap={{ scale: 0.98 }}"
+    }
+  },
+  "image_assets": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/17485710/pexels-photo-17485710.png",
+      "alt": "Abstract blue digital layers",
+      "usage": "Use as a subtle background layer or in the right column of the hero section with a gradient overlay."
+    },
+    "context_image": {
+      "url": "https://images.pexels.com/photos/733856/pexels-photo-733856.jpeg",
+      "alt": "Minimalist office desk",
+      "usage": "Use in the 'About' or 'Features' section to show context."
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text. Use APCA for critical controls.",
+    "focus_states": "Visible ring-2 ring-offset-2 ring-primary on all interactive elements.",
+    "aria": "All icon-only buttons must have aria-label. Dropzone must have role='button' and tabIndex=0."
+  },
+  "instructions_to_main_agent": [
+    "DO NOT use 'Inter' for headings. Import 'Manrope' from Google Fonts.",
+    "Implement the 'Dropzone' with the specific styles defined above. It is the core interaction.",
+    "Use the 'Electric Cobalt' palette. Avoid generic 'Tailwind Blue' (blue-500). Use specific hex codes provided.",
+    "For the 'Crop' tool, ensure the overlay is dark (bg-black/50) to make the crop area pop.",
+    "Use 'Sonner' for all notifications (success/error).",
+    "Ensure the 'Theme Toggle' is prominent but not distracting.",
+    "Follow the 'Workspace' layout strategy for the main app view: Sidebar for thumbnails, Main area for canvas."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts. Use asymmetry.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for floating panels.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include data-testid attribute."
+  ]
+}
