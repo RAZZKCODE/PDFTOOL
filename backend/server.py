@@ -138,7 +138,7 @@ async def pdf_to_images(
         if pages:
             page_list = [int(p) for p in pages.split(",")]
         
-        images = convert_from_path(str(file_path), dpi=dpi)
+        images = convert_from_path(str(file_path), dpi=dpi, poppler_path='/usr/bin')
         
         results = []
         for idx, image in enumerate(images, start=1):
