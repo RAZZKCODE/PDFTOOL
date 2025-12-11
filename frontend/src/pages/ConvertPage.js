@@ -118,15 +118,28 @@ const ConvertPage = () => {
             </div>
           </div>
 
-          <Button
-            onClick={handleConvert}
-            disabled={converting}
-            className="w-full h-12 text-lg"
-            data-testid="convert-button"
-          >
-            <ImageIcon className="w-5 h-5 mr-2" />
-            {converting ? 'Converting...' : 'Convert to Images'}
-          </Button>
+          <div className="flex gap-4">
+            <Button
+              onClick={handleConvert}
+              disabled={converting}
+              className="flex-1 h-12 text-lg"
+              data-testid="convert-button"
+            >
+              <ImageIcon className="w-5 h-5 mr-2" />
+              {converting ? 'Converting...' : 'Convert to Images'}
+            </Button>
+            {images.length > 0 && (
+              <Button
+                onClick={downloadAll}
+                variant="outline"
+                className="h-12"
+                data-testid="download-all-top-button"
+              >
+                <Download className="w-5 h-5 mr-2" />
+                Download All ({images.length})
+              </Button>
+            )}
+          </div>
         </Card>
 
         {images.length > 0 && (
